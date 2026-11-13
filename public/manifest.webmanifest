@@ -1,0 +1,2 @@
+{ "name": "مزروعاتي | MAZROUATI", "short_name": "مزروعاتي", "lang": "ar", "dir": "rtl", "start_url": "/", "display": "standalone",
+  "background_color": "#f7f3ec", "theme_color": "#46352b", "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }

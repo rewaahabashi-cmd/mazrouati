@@ -1,0 +1,325 @@
+// النصوص المعاد صياغتها للقصص وأوصاف الصور (عربي/إنجليزي).
+// القاعدة: لا وقائع جديدة. كل جملة مأخوذة من نصوص رواء السابقة أو من وصف بصري لما يظهر في الصورة.
+// النصوص الأصلية تُحفظ كاملة في legacy داخل كل سجل، وفي نسخة استعادة مستقلة.
+
+type L = { ar: string; en: string };
+export type StageSeed = { id: string; title: L; body: L; note?: L; photoIds: string[] };
+export type StorySeed = {
+  id: string; period: 'before' | 'war' | 'growing' | 'none';
+  plant: L; title: L; subtitle: L; intro: L; stages: StageSeed[]; closing?: L; cover?: string;
+  publicNote?: L; review?: string;
+};
+
+export const stories: StorySeed[] = [
+  {
+    id: 'before', period: 'before', cover: 'p57',
+    plant: { ar: 'نباتات الزينة', en: 'Ornamental plants' },
+    title: { ar: 'في رقعةٍ صغيرة، اتّسع المكانُ للجمال', en: 'In a small corner, there was room for beauty' },
+    subtitle: { ar: 'حين كانت البدايةُ لونًا', en: 'When the beginning was colour' },
+    intro: {
+      ar: 'من شغفٍ بالزهور والألوان، ومن أُلفةٍ مع أوراق النبات وتفاصيلها الدقيقة، وُلدت علاقتي بالزراعة المنزلية.\n\nفي منوّرة البيت كانت مزروعاتي: رقعةٌ صغيرة في مساحتها، رحبةٌ في أثرها، ومن أحبّ الأمكنة التي آوي إلى الجلوس قبالتها. لم يكن المحصول يشغلني آنذاك؛ كان يكفيني جمالُ النبات، وما يبثّه في المكان من سكينة.',
+      en: 'My bond with home gardening grew from a love of flowers and colour, and a quiet intimacy with leaves and their finest details.\n\nMy plants lived in the light well of our home: modest in size, generous in what it gave, and one of the places I most loved to sit before. Harvests did not concern me then. The beauty of the plants was enough, and the stillness they lent the place.',
+    },
+    stages: [
+      { id: 'colours', title: { ar: 'ألوانُ البدايات', en: 'First colours' },
+        body: { ar: 'بياضٌ وحمرةٌ في البتلات، وبنفسجٌ في الأوراق، وخضرةٌ يرصّعها الأصفر؛ أصصٌ متجاورة تستند إلى جدار البيت.', en: 'White and crimson petals, violet leaves, green flecked with yellow — pots set side by side against the wall of the house.' },
+        photoIds: ['p57', 'p50', 'p51', 'p52', 'p53', 'p54', 'p55', 'p56', 'p58', 'p60', 'p61', 'p62'] },
+      { id: 'basil-2019', title: { ar: 'ريحانٌ من الأرشيف', en: 'Basil from the archive' },
+        body: { ar: 'صورةُ ريحانٍ من أرشيف تلك الأيام، قبل الحرب.', en: 'Basil, kept in the archive of those days before the war.' },
+        photoIds: ['p59'] },
+    ],
+  },
+  {
+    id: 'tomato', period: 'war', cover: 'p10',
+    plant: { ar: 'البندورة', en: 'Tomato' },
+    title: { ar: 'البندورة: تجربتان ودرسٌ واحد', en: 'Tomatoes: two attempts, one lesson' },
+    subtitle: { ar: 'أولُ الفرح، وأولُ المعرفة', en: 'The first joy, and the first lesson' },
+    intro: {
+      ar: 'زرعتُ البندورة مرتين؛ في الأولى تعلّمت، وفي الثانية رأيتُ ثمرةَ ما تعلّمت.',
+      en: 'I grew tomatoes twice. The first time taught me; the second showed me what I had learned.',
+    },
+    stages: [
+      { id: 'first', title: { ar: 'الشتلةُ الأولى في قوّارها الصغير', en: 'The first seedling, in its small pot' },
+        body: {
+          ar: 'بقيت شتلتي الأولى في قوّارٍ صغير إلى جوار النافذة. رحتُ أرقب زهرتها الصفراء، ثم ثمارها الخضراء الصغيرة وهي تتبدّل ألوانها.\n\nلم أكن أعلم حينها أنها تحتاج إلى قوّارٍ أرحب، فذوَت شيئًا فشيئًا حتى ماتت. ومع ذلك بقيت تجربةً جميلة، وتعلّمتُ منها ما لم أكن أعرف.',
+          en: 'My first seedling stayed in a small pot beside the window. I watched its yellow flower, then its small green fruits as their colour began to turn.\n\nI did not know then that it needed a roomier pot, and little by little it faded until it died. Still, it remained a beautiful experience, and it taught me what I had not known.',
+        },
+        note: { ar: 'التواريخ هنا تقريبية، مستدلٌّ عليها من أسماء ملفات الصور.', en: 'Dates here are approximate, inferred from the photo file names.' },
+        photoIds: ['p07', 'p08', 'p09', 'p10', 'p00'] },
+      { id: 'roof', title: { ar: 'التجربةُ اللاحقة فوق السطح', en: 'The later attempt, on the roof' },
+        body: {
+          ar: 'ثم زرعتُ شتلةً أخرى فوق السطح، فكان حظّها من النجاح أوفر. غير أن أجمل ما فيها ظلّ هو نفسه ما أحببته في الأولى: المراقبة، والعناية، والتعلّم؛ لا وفرةُ الثمار.',
+          en: 'Later I planted another seedling on the roof, and it fared better. Yet what I loved most in it was what I had loved in the first: watching, tending, learning — never the abundance of fruit.',
+        },
+        photoIds: ['p33', 'p45', 'p46', 'p41'] },
+      { id: 'fruit', title: { ar: 'حبّةٌ من الأرشيف', en: 'One from the archive' },
+        body: { ar: 'حبّةُ بندورةٍ صغيرة احتفظتُ بصورتها، ولم أدوّن بعدُ إلى أيّ التجربتين تنتمي.', en: 'A small tomato whose photograph I kept; I have yet to note which of the two attempts it belongs to.' },
+        photoIds: ['p12'] },
+    ],
+  },
+  {
+    id: 'pepper', period: 'war', cover: 'p32',
+    plant: { ar: 'الفلفل', en: 'Pepper' },
+    title: { ar: 'الفلفل: أقربُ نباتاتي إلى القلب', en: 'Peppers: the plants closest to my heart' },
+    subtitle: { ar: 'من بذرةٍ صغيرة، فرحٌ يتجدّد', en: 'From a small seed, a joy renewed' },
+    intro: {
+      ar: 'الفلفل من أحبّ ما زرعت، ومن أنجح تجاربي. تعدّدت أصنافه بين يديّ: منها الطويل، ومنها الصغير المستدير.',
+      en: 'Peppers are among the dearest things I have grown, and among my most successful attempts. Many kinds passed through my hands: some long, some small and round.',
+    },
+    stages: [
+      { id: 'seeds', title: { ar: 'بذورٌ من فلفلٍ هنديّ مجفّف', en: 'Seeds from dried Indian peppers' },
+        body: {
+          ar: 'في أيام المجاعة، وقعت بين يديّ بذورٌ من فلفلٍ هنديّ مجفّف دخل غزة ضمن ما أُتيح من مواد. زرعتُها، فكانت التجربة مبعثَ سعادةٍ لي.',
+          en: 'During the days of famine, I came by seeds from dried Indian peppers that had entered Gaza among the few goods available. I planted them, and the experience brought me real happiness.',
+        },
+        photoIds: [] },
+      { id: 'roof', title: { ar: 'براعمُ وأزهارٌ وثمارٌ فوق السطح', en: 'Buds, flowers and fruit on the roof' },
+        body: {
+          ar: 'تتبّعتُ البراعم، ثم الأزهار، ثم الثمار وهي تبدّل ألوانها. بعض الشتلات أعياها النقل، ونباتات السطح لم تسلم من الآفات.',
+          en: 'I followed the buds, then the flowers, then the fruit as it changed its colours. Some seedlings were worn out by being moved, and the plants on the roof were not spared by pests.',
+        },
+        photoIds: ['p31', 'p34', 'p32', 'p43', 'p36', 'p37'] },
+      { id: 'picked', title: { ar: 'ثمارٌ بأشكالٍ وألوان', en: 'Fruit of many shapes and colours' },
+        body: {
+          ar: 'لم تكن الكميات وفيرة؛ كانت متعتي في العناية اليومية، وفي كل تفصيلٍ جديد يتكشّف لعيني.',
+          en: 'The yield was never plentiful. My pleasure lay in the daily care, and in every new detail that revealed itself to me.',
+        },
+        photoIds: ['p14', 'p35'] },
+    ],
+  },
+  {
+    id: 'okra', period: 'war', cover: 'p17',
+    plant: { ar: 'البامية', en: 'Okra' },
+    title: { ar: 'البامية: زهرةٌ قصيرةُ العمر', en: 'Okra: a short-lived flower' },
+    subtitle: { ar: 'تفصيلٌ بديع لم أكن أعرفه', en: 'An exquisite detail I had never known' },
+    intro: { ar: 'زرعتُ نبتتين من البامية، ورحتُ أتعهّدهما بالمتابعة إلى جوار النافذة.', en: 'I grew two okra plants and kept watch over them beside the window.' },
+    stages: [
+      { id: 'leaves', title: { ar: 'نبتتان إلى جوار النافذة', en: 'Two plants by the window' },
+        body: { ar: 'أوراقٌ وساقٌ تشتدّ في الأصيص.', en: 'Leaves and a stem gathering strength in the pot.' },
+        photoIds: ['p15', 'p16'] },
+      { id: 'flower', title: { ar: 'الزهرة', en: 'The flower' },
+        body: { ar: 'أحببتُ زهرتها حبًّا جمًّا، وأدهشني أنها لا تتفتّح إلا لوقتٍ قصير، ثم تُفسح المكان لثمرةٍ تبدأ بالتكوّن.', en: 'I loved its flower dearly, and was astonished that it opens for only a brief while before making way for the fruit that begins to form.' },
+        photoIds: ['p17'] },
+      { id: 'tape', title: { ar: 'ساقٌ جريحة وأربعُ ثمرات', en: 'A wounded stem and four pods' },
+        body: {
+          ar: 'في إحدى التجارب، ضمدتُ ساقًا متضرّرة بشريط. وعلى النبتة الصغيرة ظهرت أربعُ ثمرات، ثم تتابعت بعدها ثمارٌ أخرى.\n\nكانت الكميات يسيرة، لكنّ التفاصيل التي كنت أرقبها يومًا بعد يوم هي ما جعل هذه التجربة أثيرةً لديّ.',
+          en: 'Once, I bound a damaged stem with tape. Four pods appeared on the small plant, and others followed in their time.\n\nThe quantities were modest, but the details I watched day after day are what made this experience so dear to me.',
+        },
+        photoIds: [] },
+    ],
+  },
+  {
+    id: 'carrot', period: 'war', cover: 'p24',
+    plant: { ar: 'الجزر', en: 'Carrot' },
+    title: { ar: 'الجزر: حسبتُه بقدونسًا', en: 'Carrots: I took them for parsley' },
+    subtitle: { ar: 'مفاجأةٌ صغيرة تحت التراب', en: 'A small surprise beneath the soil' },
+    intro: {
+      ar: 'اشتريتُ بذورًا على أنها بقدونس… فإذا بها جزر!\n\nكنت أرقب الأوراق وهي تعلو، ولا أدري ما الذي يخبّئه لي باطن التربة.',
+      en: 'I bought seeds sold to me as parsley… and they turned out to be carrots!\n\nI watched the leaves rise, with no idea what the soil was keeping for me below.',
+    },
+    stages: [
+      { id: 'harvest', title: { ar: 'حين أطلّت الحبّات', en: 'When they showed themselves' },
+        body: { ar: 'حين أطلّت حبّات الجزر الصغيرة، كانت مفاجأةً أحببتها: نجاحٌ صغير، ودرسٌ جديد في التعرّف إلى النبات.', en: 'When the little carrots finally showed themselves, it was a surprise I loved: a small success, and a new lesson in coming to know plants.' },
+        photoIds: ['p24'] },
+    ],
+  },
+  {
+    id: 'basil', period: 'war', cover: 'p05',
+    plant: { ar: 'الريحان', en: 'Basil' },
+    title: { ar: 'الريحان: من شتلةٍ صغيرة إلى بذورٍ جديدة', en: 'Basil: from a small seedling to new seeds' },
+    subtitle: { ar: 'حكايةٌ تمتدّ في بذرة', en: 'A story that lives on in a seed' },
+    intro: {
+      ar: 'كان الريحان عزيزَ المنال في أيام الحرب. وجدتُ شتلةً صغيرة مع طفل، فاشتريتُها. ولمّا اشتدّ عودها، زرعتُ من بذورها نباتاتٍ أخرى.\n\nأحببتُ أن أشهد دورة النموّ وهي تكتمل: من شتلةٍ أتعهّدها بالعناية، إلى بذورٍ أعود فأودعها التراب.',
+      en: 'Basil was hard to come by during the war. I found a small seedling with a child and bought it. Once it had grown strong, I sowed other plants from its seeds.\n\nI loved witnessing the cycle come full circle: from a seedling I tended, to seeds I returned to the soil.',
+    },
+    stages: [
+      { id: 'pot', title: { ar: 'في الأصيص', en: 'In the pot' },
+        body: { ar: 'أوراق الريحان المتقابلة، وسيقانه، وأزهاره في الأطراف.', en: 'The basil’s paired leaves, its stems, and the flowers at its tips.' },
+        note: { ar: 'تاريخ هذه الصورة غير مؤكَّد.', en: 'The date of this photograph is not confirmed.' },
+        photoIds: ['p05'] },
+    ],
+  },
+  {
+    id: 'fava', period: 'war', cover: 'p25',
+    plant: { ar: 'الفول', en: 'Fava beans' },
+    title: { ar: 'الفول: أوراقٌ وقرون', en: 'Fava beans: leaves and pods' },
+    subtitle: { ar: 'صورٌ من دفتري، وحكايةٌ لم تُكتب بعد', en: 'Pages from my notebook, a story yet to be written' },
+    intro: {
+      ar: 'هذه صور الفول من دفتر مزروعاتي: أوراقه، وقرونه الخضراء على النبات قرب النافذة.\n\nلم أدوّن بعدُ تفاصيل هذه التجربة — متى زرعته، وكيف مضت — وسأضيفها حين أوثّقها.',
+      en: 'These are the fava beans from my plant notebook: their leaves, and their green pods on the plant near the window.\n\nI have not yet recorded the details of this attempt — when I sowed them, how it unfolded — and I will add them once I do.',
+    },
+    stages: [
+      { id: 'pods', title: { ar: 'القرون على النبات', en: 'Pods on the plant' },
+        body: { ar: '', en: '' }, photoIds: ['p25', 'p26', 'p01'] },
+    ],
+  },
+  {
+    id: 'garlic', period: 'war', cover: 'p48',
+    plant: { ar: 'الثوم', en: 'Garlic' },
+    title: { ar: 'الثوم: ثلاثةُ فصوصٍ في القوّار الأزرق', en: 'Garlic: three cloves in the blue pot' },
+    subtitle: { ar: 'أوراقٌ أرقبها وهي تشقّ طريقها', en: 'Leaves I watched find their way up' },
+    intro: {
+      ar: 'أودعتُ ثلاثة فصوصٍ من الثوم القوّارَ الأزرق، ورحتُ أرقب أوراقها وهي تشقّ طريقها.',
+      en: 'I set three cloves of garlic in the blue pot and watched their leaves find their way up.',
+    },
+    stages: [
+      { id: 'leaves', title: { ar: 'الأوراق', en: 'The leaves' },
+        body: { ar: 'صورةٌ من تفاصيل هذه التجربة احتفظتُ بها، وسأضيف بقية ملاحظاتي حين أوثّقها.', en: 'One detail of this attempt that I kept; the rest of my notes will follow once I write them down.' },
+        photoIds: ['p48'] },
+    ],
+  },
+  {
+    id: 'radish', period: 'war', cover: 'p49',
+    plant: { ar: 'الفجل', en: 'Radish' },
+    title: { ar: 'الفجل: فرحٌ صغير تحت الأوراق', en: 'Radish: a small joy beneath the leaves' },
+    subtitle: { ar: 'أوراقٌ وارفة وجذرٌ صغير', en: 'Lush leaves, a modest root' },
+    intro: {
+      ar: 'اتّسعت أوراق الفجل، أمّا جذره فبقي صغيرًا. احتفظتُ بصورة الفجلة كما خرجت، بأوراقها وجذورها.\n\nتجربةٌ أخرى تعلّمتُ منها، دون أن أزنها بحجم المحصول.',
+      en: 'The radish leaves spread wide, while the root stayed small. I kept a photograph of the little radish just as it came out, leaves and roots and all.\n\nAnother attempt I learned from, without weighing it by the size of the harvest.',
+    },
+    stages: [
+      { id: 'root', title: { ar: 'كما خرجت', en: 'Just as it came out' }, body: { ar: '', en: '' }, photoIds: ['p49'] },
+    ],
+  },
+  {
+    id: 'potato', period: 'war',
+    plant: { ar: 'البطاطا', en: 'Potato' },
+    title: { ar: 'البطاطا: أوراقٌ أراها لأول مرة', en: 'Potatoes: leaves I was seeing for the first time' },
+    subtitle: { ar: 'من خمسة سنتيمترات إلى عشرة', en: 'From five centimetres to ten' },
+    intro: {
+      ar: 'تتبّعتُ برعم البطاطا وهو ينمو، من نحو خمسة سنتيمترات إلى نحو عشرة. كانت المرة الأولى التي أشهد فيها أوراق البطاطا وهي تنمو.\n\nأحببتُ هذا الاكتشاف وأنا أراقب الأوراق؛ ولم تكن قيمته يومًا في وفرة المحصول.',
+      en: 'I followed the potato sprout as it grew, from about five centimetres to about ten. It was the first time I had witnessed potato leaves as they grow.\n\nI loved the discovery as I watched the leaves; its worth never lay in the size of any harvest.',
+    },
+    stages: [],
+    publicNote: { ar: 'في أرشيفي صورُ أوراقٍ قد تكون للبطاطا، وسأضيفها حين أتثبّت منها.', en: 'My archive holds leaf photographs that may belong to the potatoes; I will add them once I am certain.' },
+    review: 'الصورتان p03 وp04 تتوافقان بصريًا مع البطاطا حسب المراجعة السابقة؛ لم تُربطا بالقصة حتى تؤكدي.',
+  },
+  {
+    id: 'spinach', period: 'war',
+    plant: { ar: 'السبانخ', en: 'Spinach' },
+    title: { ar: 'السبانخ: في السابعة صباحًا', en: 'Spinach: at seven in the morning' },
+    subtitle: { ar: 'موعدٌ مع البادرات الأولى', en: 'An appointment with the first seedlings' },
+    intro: {
+      ar: 'في السابعة صباحًا، غمرتني فرحةٌ كبيرة بظهور أولى بادرات السبانخ.\n\nانتظرتُ نموّها ورعيتُها بعيني؛ بادراتٌ صغيرة أهدت صباحي شيئًا من الجمال.',
+      en: 'At seven in the morning, a great joy came over me as the first spinach seedlings appeared.\n\nI waited for them to grow and kept watch over them — small seedlings that lent my morning a little beauty.',
+    },
+    stages: [],
+    review: 'الصورتان p18 وp19 قد ترتبطان بالسبانخ، والبادرات p20 وp22 صغيرة جدًا لتحديدها؛ لم تُربط أي صورة حتى تؤكدي.',
+  },
+  {
+    id: 'ornamental', period: 'war', cover: 'p21',
+    plant: { ar: 'نبتة زينة', en: 'Ornamental plant' },
+    title: { ar: 'نبتةُ زينةٍ عاشت معنا', en: 'An ornamental plant that lived with us' },
+    subtitle: { ar: 'حكايةٌ تنتظر أن تُروى', en: 'A story waiting to be told' },
+    intro: {
+      ar: 'يحفظ أرشيفي صورًا لنبتة زينةٍ ذات أوراقٍ وردية عاشت معنا. سأروي حكايتها حين أتثبّت من تفاصيلها.',
+      en: 'My archive keeps photographs of an ornamental plant with rosy leaves that lived alongside us. I will tell its story once I am sure of the details.',
+    },
+    stages: [
+      { id: 'photos', title: { ar: 'الأوراق الوردية', en: 'The rosy leaves' }, body: { ar: '', en: '' }, photoIds: ['p21', 'p23'] },
+    ],
+  },
+  {
+    id: 'moments', period: 'war', cover: 'p13',
+    plant: { ar: 'لحظات', en: 'Moments' },
+    title: { ar: 'لحظاتٌ بين النباتات', en: 'Moments among the plants' },
+    subtitle: { ar: 'بين كوب شايٍ ونسمة هواء', en: 'Between a cup of tea and a passing breeze' },
+    intro: {
+      ar: 'بين كوب شايٍ ونسمة هواء، تنمو تفاصيل الحياة.\n\nهنا أحتفظ بمشاهد صغيرة تحيط بالنباتات: ضوء الشمس، والأصص، والشبّاك، والسطح. فبعض التفاصيل الصغيرة جديرةٌ بأن تبقى في الذاكرة.',
+      en: 'Between a cup of tea and a passing breeze, the details of life go on growing.\n\nHere I keep small scenes gathered around the plants: sunlight, pots, the window, the roof. Some small details deserve to stay in memory.',
+    },
+    stages: [
+      { id: 'home', title: { ar: 'في البيت', en: 'At home' }, body: { ar: '', en: '' }, photoIds: ['p13', 'p27', 'p29', 'p30', 'p28', 'p02'] },
+      { id: 'roof', title: { ar: 'فوق السطح', en: 'On the roof' }, body: { ar: '', en: '' }, photoIds: ['p39', 'p42', 'p44', 'p40'] },
+    ],
+  },
+  {
+    id: 'about', period: 'none', cover: 'p47',
+    plant: { ar: 'إطلالة', en: 'The view' },
+    title: { ar: 'إطلالةُ البيت', en: 'The view from home' },
+    subtitle: { ar: 'الشجرة ذات الأزهار البرتقالية', en: 'The tree with orange blossoms' },
+    intro: {
+      ar: 'هذه الشجرة جزءٌ من المشهد الذي تطلّ عليه غرفتي في البيت، وليست مما زرعت.',
+      en: 'This tree belongs to the view my room at home looks out on; it is not one of the plants I grew.',
+    },
+    stages: [{ id: 'view', title: { ar: 'من النافذة', en: 'From the window' }, body: { ar: '', en: '' }, photoIds: ['p47'] }],
+  },
+  {
+    id: 'review', period: 'none',
+    plant: { ar: 'تحتاج مراجعة', en: 'Needs review' },
+    title: { ar: 'صورٌ تنتظر حكايتها', en: 'Photographs waiting for their story' },
+    subtitle: { ar: 'مساحةٌ للتوثيق على مهل', en: 'A space to document, unhurried' },
+    intro: {
+      ar: 'صورٌ من أرشيفي لم يتّضح بعدُ نباتُها أو زمنها أو الحكاية التي تنتمي إليها. آثرتُ أن تبقى بلا تخمين، حتى أضيف تفاصيلها.',
+      en: 'Photographs from my archive whose plant, time or story is not yet clear. I have chosen to leave them unguessed until I can add their details.',
+    },
+    stages: [{ id: 'pending', title: { ar: 'بانتظار التحديد', en: 'Awaiting identification' }, body: { ar: '', en: '' }, photoIds: ['p03', 'p04', 'p06', 'p11', 'p18', 'p19', 'p20', 'p22', 'p38'] }],
+  },
+];
+
+// أوصاف الصور العامة: وصف بصري فقط. ملاحظات التدقيق تنتقل إلى review.reason (للإدارة).
+export const photoText: Record<string, { title: L; alt: L }> = {
+  p00: { title: { ar: 'ثمرة يتغيّر لونها', en: 'A fruit turning colour' }, alt: { ar: 'ثمرة بندورة صغيرة على الشتلة في أصيص بجانب نافذة وصندوق أحمر.', en: 'A small tomato on the plant in a pot beside a window and a red box.' } },
+  p01: { title: { ar: 'أوراق الفول وقرونه', en: 'Fava leaves and pods' }, alt: { ar: 'أوراق الفول وقرون خضراء على الساق قرب النافذة.', en: 'Fava bean leaves and green pods on the stem near the window.' } },
+  p02: { title: { ar: 'الأصص في مساحة البيت', en: 'Pots around the house' }, alt: { ar: 'صف أصص وأحواض زراعة بمحاذاة جدار المساحة المكشوفة.', en: 'A row of pots and planters along the wall of the open-air space.' } },
+  p03: { title: { ar: 'أوراق لم تُحدَّد بعد', en: 'Leaves not yet identified' }, alt: { ar: 'أوراق نبات خضراء في حوض أحمر.', en: 'Green plant leaves in a red planter.' } },
+  p04: { title: { ar: 'أوراق لم تُحدَّد بعد', en: 'Leaves not yet identified' }, alt: { ar: 'أوراق نبات خضراء في حوض أحمر، لقطة ثانية.', en: 'Green plant leaves in a red planter, a second shot.' } },
+  p05: { title: { ar: 'الريحان في الأصيص', en: 'Basil in its pot' }, alt: { ar: 'ريحان بأوراق متقابلة مسنّنة الحواف وسيقان أرجوانية وأزهار طرفية.', en: 'Basil with paired, serrated leaves, purple stems and flower spikes.' } },
+  p06: { title: { ar: 'أوراق لم تُحدَّد بعد', en: 'Leaves not yet identified' }, alt: { ar: 'أوراق نبات رفيعة في أصيص قرب النافذة.', en: 'Fine plant leaves in a pot near the window.' } },
+  p07: { title: { ar: 'بداية الإزهار', en: 'The first flower' }, alt: { ar: 'شتلة بندورة صغيرة في أصيص بجوار النافذة، مع زهرة صفراء.', en: 'A young tomato plant in a pot by the window, with a yellow flower.' } },
+  p08: { title: { ar: 'ثمار خضراء صغيرة', en: 'Small green fruit' }, alt: { ar: 'شتلة البندورة في الأصيص قرب النافذة مع ثمار خضراء صغيرة.', en: 'The tomato plant in its pot by the window, with small green fruit.' } },
+  p09: { title: { ar: 'متابعة الثمار', en: 'Watching the fruit' }, alt: { ar: 'ثمار بندورة صغيرة على الشتلة قرب النافذة، في لقطة مائلة.', en: 'Small tomatoes on the plant by the window, in a tilted shot.' } },
+  p10: { title: { ar: 'لون جديد للثمرة', en: 'A new colour' }, alt: { ar: 'ثمرة بندورة تتحوّل إلى البرتقالي في الأصيص قرب الحوض الأحمر.', en: 'A tomato turning orange in the pot beside the red planter.' } },
+  p11: { title: { ar: 'بادرات في الحوض الأحمر', en: 'Seedlings in the red planter' }, alt: { ar: 'بادرات كثيرة في حوض أحمر.', en: 'Many seedlings in a red planter.' } },
+  p12: { title: { ar: 'حبة بندورة صغيرة', en: 'A small tomato' }, alt: { ar: 'حبة بندورة حمراء صغيرة في كف اليد.', en: 'A small red tomato in the palm of a hand.' } },
+  p13: { title: { ar: 'شاي بين النباتات', en: 'Tea among the plants' }, alt: { ar: 'أكواب شاي على صينية، والأصص في الخلفية.', en: 'Cups of tea on a tray, with pots in the background.' } },
+  p14: { title: { ar: 'فلفل أخضر صغير', en: 'Small green peppers' }, alt: { ar: 'ثمار فلفل خضراء صغيرة مع أوراقها في طبق.', en: 'Small green peppers with their leaves on a plate.' } },
+  p15: { title: { ar: 'البامية بجانب النافذة', en: 'Okra by the window' }, alt: { ar: 'نبتة بامية في أصيص بني بجانب النافذة، تظهر أوراقها وساقها.', en: 'An okra plant in a brown pot by the window, showing its leaves and stem.' } },
+  p16: { title: { ar: 'البامية تكبر', en: 'The okra growing' }, alt: { ar: 'نبتة البامية في الأصيص بجانب النافذة، لقطة أقرب للأوراق.', en: 'The okra plant in its pot by the window, closer to the leaves.' } },
+  p17: { title: { ar: 'زهرة البامية', en: 'The okra flower' }, alt: { ar: 'زهرة بامية فاتحة بمركز داكن بين أوراق النبات.', en: 'A pale okra flower with a dark centre among the leaves.' } },
+  p18: { title: { ar: 'أوراق خضراء في حوض', en: 'Green leaves in a planter' }, alt: { ar: 'أوراق خضراء عريضة في حوض.', en: 'Broad green leaves in a planter.' } },
+  p19: { title: { ar: 'أوراق خضراء في اليد', en: 'Green leaves in hand' }, alt: { ar: 'مجموعة أوراق خضراء في اليد.', en: 'A bunch of green leaves held in a hand.' } },
+  p20: { title: { ar: 'البادرات الأولى في التربة', en: 'First seedlings in the soil' }, alt: { ar: 'بادرات صغيرة جدًا في تربة حوض مستطيل.', en: 'Tiny seedlings in the soil of a long planter.' } },
+  p21: { title: { ar: 'أوراق وردية', en: 'Pink leaves' }, alt: { ar: 'نبتة زينة عصارية بأوراق وردية بنية في حوض طويل.', en: 'A succulent ornamental plant with pinkish-brown leaves in a long planter.' } },
+  p22: { title: { ar: 'بداية نمو في الحوض', en: 'Early growth in the planter' }, alt: { ar: 'بادرات رفيعة في حوض طويل.', en: 'Slender seedlings in a long planter.' } },
+  p23: { title: { ar: 'تفاصيل نبتة الزينة', en: 'Details of the ornamental plant' }, alt: { ar: 'لقطة قريبة لنبتة زينة عصارية بأوراق وردية بنية.', en: 'A close-up of a succulent ornamental plant with pinkish-brown leaves.' } },
+  p24: { title: { ar: 'حبات الجزر الصغيرة', en: 'The little carrots' }, alt: { ar: 'حبات جزر صغيرة مع أوراقها وجذورها في اليد.', en: 'Small carrots with their leaves and roots, held in a hand.' } },
+  p25: { title: { ar: 'قرون الفول', en: 'Fava pods' }, alt: { ar: 'لقطة قريبة لقرون فول خضراء على النبتة قرب النافذة.', en: 'A close-up of green fava pods on the plant near the window.' } },
+  p26: { title: { ar: 'نبتة الفول', en: 'The fava plant' }, alt: { ar: 'نبتة فول بأوراق مركّبة وقرون ظاهرة في أصيص.', en: 'A fava plant with compound leaves and visible pods in a pot.' } },
+  p27: { title: { ar: 'أصص الزينة والأزهار', en: 'Ornamental pots and flowers' }, alt: { ar: 'مجموعة أصص زينة، بينها نبات عصاري مزهر بالبرتقالي.', en: 'A group of ornamental pots, among them a succulent flowering in orange.' } },
+  p28: { title: { ar: 'نمو صغير حول نبتة الزينة', en: 'Small growth around the ornamental' }, alt: { ar: 'حوض طويل يجمع نبتة عصارية ونباتات صغيرة.', en: 'A long planter holding a succulent and small plants.' } },
+  p29: { title: { ar: 'أصص في الضوء', en: 'Pots in the light' }, alt: { ar: 'أصص متعددة على أرضية المساحة المكشوفة قرب الجدار.', en: 'Several pots on the floor of the open-air space near the wall.' } },
+  p30: { title: { ar: 'نباتات تتشارك الأصيص', en: 'Plants sharing a pot' }, alt: { ar: 'عدة أنواع من النباتات في وعاء واحد.', en: 'Several kinds of plants in a single pot.' } },
+  p31: { title: { ar: 'الفلفل في الحوض الأزرق', en: 'Peppers in the blue planter' }, alt: { ar: 'نباتات فلفل في حوض أزرق، وأصص صغيرة في المقدمة.', en: 'Pepper plants in a blue planter, with small pots in front.' } },
+  p32: { title: { ar: 'أزهار الفلفل وثماره الطويلة', en: 'Pepper flowers and long fruit' }, alt: { ar: 'أزهار بيضاء وثمار فلفل خضراء طويلة بين الأوراق.', en: 'White flowers and long green peppers among the leaves.' } },
+  p33: { title: { ar: 'شتلة بندورة فوق السطح', en: 'A tomato seedling on the roof' }, alt: { ar: 'أوراق مركّبة مسنّنة لشتلة بندورة في أصيص فوق أرضية السطح.', en: 'Serrated compound leaves of a tomato seedling in a pot on the roof.' } },
+  p34: { title: { ar: 'أزهار جديدة', en: 'New flowers' }, alt: { ar: 'نبتة فلفل مزهرة في وعاء رمادي فوق السطح.', en: 'A flowering pepper plant in a grey pot on the roof.' } },
+  p35: { title: { ar: 'ثمار بألوان وأشكال مختلفة', en: 'Fruit of many shapes and colours' }, alt: { ar: 'ثمار فلفل طويلة ومستديرة، خضراء وحمراء.', en: 'Long and round peppers, green and red.' } },
+  p36: { title: { ar: 'الفلفل في وعائه', en: 'Peppers in their pot' }, alt: { ar: 'نبتة فلفل في وعاء رمادي بثمار خضراء وحمراء.', en: 'A pepper plant in a grey pot with green and red fruit.' } },
+  p37: { title: { ar: 'الثمار بين الأغصان', en: 'Fruit among the branches' }, alt: { ar: 'نبتة الفلفل بثمارها الملوّنة، لقطة أفقية.', en: 'The pepper plant with its colourful fruit, a landscape shot.' } },
+  p38: { title: { ar: 'نبتة بأوراق مفصّصة', en: 'A plant with lobed leaves' }, alt: { ar: 'نبتة ذات أوراق مفصّصة في وعاء أبيض.', en: 'A plant with lobed leaves in a white pot.' } },
+  p39: { title: { ar: 'صف الأصص فوق السطح', en: 'Pots lined up on the roof' }, alt: { ar: 'مشهد واسع لأصص الزراعة مصطفّة قرب جدار السطح.', en: 'A wide view of pots lined up along the roof wall.' } },
+  p40: { title: { ar: 'العناية بالنباتات', en: 'Tending the plants' }, alt: { ar: 'شخص يعتني بالنباتات بين أصص السطح.', en: 'Someone tending the plants among the pots on the roof.' } },
+  p41: { title: { ar: 'حبتا بندورة', en: 'Two tomatoes' }, alt: { ar: 'حبتا بندورة في اليد.', en: 'Two tomatoes held in a hand.' } },
+  p42: { title: { ar: 'زاوية خضراء فوق السطح', en: 'A green corner on the roof' }, alt: { ar: 'أصص وحوض أزرق قرب جدار السطح.', en: 'Pots and a blue planter near the roof wall.' } },
+  p43: { title: { ar: 'الحوض الأزرق فوق السطح', en: 'The blue planter on the roof' }, alt: { ar: 'نباتات فلفل في الحوض الأزرق بينها ثمار طويلة.', en: 'Pepper plants in the blue planter with long fruit among them.' } },
+  p44: { title: { ar: 'مساحة الزراعة فوق السطح', en: 'The growing space on the roof' }, alt: { ar: 'صف طويل من الأصص على السطح.', en: 'A long row of pots on the roof.' } },
+  p45: { title: { ar: 'البندورة بين أصص السطح', en: 'Tomatoes among the roof pots' }, alt: { ar: 'نبتة بندورة تحمل ثمارًا خضراء وحمراء وسط أصص فوق السطح.', en: 'A tomato plant bearing green and red fruit among pots on the roof.' } },
+  p46: { title: { ar: 'ثمار تنضج فوق السطح', en: 'Fruit ripening on the roof' }, alt: { ar: 'ثمار بندورة بدرجات نضج مختلفة على النبتة فوق السطح.', en: 'Tomatoes at different stages of ripeness on the plant on the roof.' } },
+  p47: { title: { ar: 'الشجرة ذات الأزهار البرتقالية', en: 'The tree with orange blossoms' }, alt: { ar: 'شجرة بأزهار برتقالية كما تظهر من نافذة الغرفة.', en: 'A tree with orange blossoms, as seen from the bedroom window.' } },
+  p48: { title: { ar: 'الثوم في القوّار الأزرق', en: 'Garlic in the blue pot' }, alt: { ar: 'أوراق ثوم نامية في وعاء أزرق قرب النافذة.', en: 'Garlic leaves growing in a blue pot near the window.' } },
+  p49: { title: { ar: 'الفجلة الصغيرة', en: 'The little radish' }, alt: { ar: 'حبة فجل صغيرة وردية بأوراقها وجذورها في اليد.', en: 'A small pink radish with its leaves and roots, held in a hand.' } },
+  p50: { title: { ar: 'أصيصان من البدايات', en: 'Two pots from the beginning' }, alt: { ar: 'أصيصان صغيران بجوار جدار منوّرة البيت.', en: 'Two small pots beside the wall of the light well.' } },
+  p51: { title: { ar: 'زهور بيضاء وصفراء', en: 'White and yellow flowers' }, alt: { ar: 'نبتة مزهرة بالأبيض والأصفر في أصيص، ونبتة عصارية خلفها.', en: 'A plant flowering white and yellow in a pot, with a succulent behind it.' } },
+  p52: { title: { ar: 'ألوان متجاورة في المنوّرة', en: 'Colours side by side' }, alt: { ar: 'أزهار بيضاء وحمراء ونباتات خضراء متجاورة في أصص.', en: 'White and red flowers and green plants side by side in pots.' } },
+  p53: { title: { ar: 'أوراق بنفسجية', en: 'Purple leaves' }, alt: { ar: 'نبتة زينة بأوراق بنفسجية وحواف خضراء في وعاء داكن.', en: 'An ornamental plant with purple leaves and green edges in a dark pot.' } },
+  p54: { title: { ar: 'الأصص في ضوء الشمس', en: 'Pots in the sunlight' }, alt: { ar: 'صف أصص بمحاذاة الجدار في مساحة البيت.', en: 'A row of pots along the wall at home.' } },
+  p55: { title: { ar: 'الأزهار البيضاء', en: 'White flowers' }, alt: { ar: 'أزهار بيضاء في أصيص بني.', en: 'White flowers in a brown pot.' } },
+  p56: { title: { ar: 'أزهار حمراء في الشمس', en: 'Red flowers in the sun' }, alt: { ar: 'أزهار حمراء بين الأصص عند جدار البيت.', en: 'Red flowers among the pots by the wall of the house.' } },
+  p57: { title: { ar: 'الأبيض والأحمر', en: 'White and red' }, alt: { ar: 'أزهار بيضاء وحمراء تملأ أصصًا متجاورة في منوّرة البيت.', en: 'White and red flowers filling pots side by side in the light well.' } },
+  p58: { title: { ar: 'تفاصيل الأزهار الحمراء', en: 'Red flowers up close' }, alt: { ar: 'لقطة قريبة لأزهار حمراء صغيرة.', en: 'A close-up of small red flowers.' } },
+  p59: { title: { ar: 'ريحان من أرشيف 2019', en: 'Basil from 2019' }, alt: { ar: 'أوراق ريحان متقابلة في لقطة من أرشيف ما قبل الحرب.', en: 'Paired basil leaves in a photo from the pre-war archive.' } },
+  p60: { title: { ar: 'ألوان الأوراق', en: 'Colours of the leaves' }, alt: { ar: 'نباتات زينة بأوراق بنفسجية وخضراء منقّطة بالأصفر.', en: 'Ornamental plants with purple and yellow-speckled green leaves.' } },
+  p61: { title: { ar: 'أوراق منقّطة بالأصفر', en: 'Yellow-speckled leaves' }, alt: { ar: 'لقطة قريبة لأوراق خضراء منقّطة بالأصفر.', en: 'A close-up of green leaves speckled with yellow.' } },
+  p62: { title: { ar: 'مجموعة نباتات الزينة', en: 'A group of ornamentals' }, alt: { ar: 'نباتات زينة بأوراق ملوّنة في عدة أصص بجوار جدار البيت.', en: 'Ornamental plants with colourful leaves in several pots by the wall.' } },
+};

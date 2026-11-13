@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin
+Disallow: /preview
+Disallow: /account
+Disallow: /en/account
+Sitemap: /sitemap.xml

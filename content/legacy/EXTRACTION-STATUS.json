@@ -1,0 +1,38 @@
+{
+  "observedD1Rows": 87,
+  "exportedRows": 84,
+  "exactD1Rows": 82,
+  "publicProjections": [
+    {
+      "id": "settings",
+      "kind": "settings",
+      "source": "full public API projection",
+      "limit": "Private fields and unpublished pages, if any, cannot be confirmed."
+    },
+    {
+      "id": "site",
+      "kind": "site",
+      "source": "full public API projection",
+      "limit": "Private fields and unpublished pages, if any, cannot be confirmed."
+    }
+  ],
+  "unavailableFullValues": [
+    {
+      "id": "__before_albums",
+      "kind": "revision",
+      "reason": "D1 tool truncated the value; owner API requires interactive sign-in."
+    },
+    {
+      "id": "__draft",
+      "kind": "workspace",
+      "reason": "D1 tool truncated the value; owner API requires interactive sign-in."
+    },
+    {
+      "id": "__stable_v1",
+      "kind": "revision",
+      "reason": "D1 tool truncated the value; owner API requires interactive sign-in."
+    }
+  ],
+  "observedVisitorRecords": 0,
+  "directR2InventoryAvailable": false
+}

@@ -1,0 +1,897 @@
+{
+  "schema_version": 1,
+  "scope": "The 63 original archive photos listed in photo-index.json; exact bytes copied, original Unicode filenames and archive-relative folders retained. This is a local original-photo backup, not an export of production R2 or D1.",
+  "expected_photo_count": 63,
+  "source_photo_record_count": 63,
+  "copied_photo_count": 63,
+  "total_bytes": 21834055,
+  "missing_files": [],
+  "source_records_without_matching_original": [],
+  "hash_mismatches": [],
+  "duplicate_content_groups": [],
+  "duplicate_filename_groups": [],
+  "files": [
+    {
+      "id": "p00",
+      "name": "1001280471.jpg",
+      "path": "media/originals/دفعة_01/1001280471.jpg",
+      "source_archive_path": "دفعة_01/1001280471.jpg",
+      "size_bytes": 101780,
+      "sha256": "ef565bab6fa01e7c2e7e8e358ddd6fae66afa3fbc8fb8d932ddf6011c12734e3",
+      "source_record_ids": [
+        "p00"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p01",
+      "name": "1001280472.jpg",
+      "path": "media/originals/دفعة_01/1001280472.jpg",
+      "source_archive_path": "دفعة_01/1001280472.jpg",
+      "size_bytes": 118869,
+      "sha256": "87126db013828dc503994726bdd77e3e20232f1889610e5a24cc4620d610da0c",
+      "source_record_ids": [
+        "p01"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p02",
+      "name": "1001280483.jpg",
+      "path": "media/originals/دفعة_01/1001280483.jpg",
+      "source_archive_path": "دفعة_01/1001280483.jpg",
+      "size_bytes": 160415,
+      "sha256": "753628a75768524f639e1f7083786e3101ca6b97d0b58df6012453cc4a4cbe0d",
+      "source_record_ids": [
+        "p02"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p03",
+      "name": "1001280484.jpg",
+      "path": "media/originals/دفعة_01/1001280484.jpg",
+      "source_archive_path": "دفعة_01/1001280484.jpg",
+      "size_bytes": 98722,
+      "sha256": "9175303092a3a1907c9be1caff1c5f556dcc3e3bfc34db7dca2342a24a8e1806",
+      "source_record_ids": [
+        "p03"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p04",
+      "name": "1001280485.jpg",
+      "path": "media/originals/دفعة_01/1001280485.jpg",
+      "source_archive_path": "دفعة_01/1001280485.jpg",
+      "size_bytes": 118498,
+      "sha256": "ea3cc3b532fcab28360142e40af763c371ba2587e8f4368c56907928b43affb5",
+      "source_record_ids": [
+        "p04"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p05",
+      "name": "1001280486.jpg",
+      "path": "media/originals/دفعة_01/1001280486.jpg",
+      "source_archive_path": "دفعة_01/1001280486.jpg",
+      "size_bytes": 138419,
+      "sha256": "cac4f07885bc4fce7eaa01c488d3fe39c3c44ba9625c880e60d60cde61487fef",
+      "source_record_ids": [
+        "p05"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p06",
+      "name": "1001280487.jpg",
+      "path": "media/originals/دفعة_01/1001280487.jpg",
+      "source_archive_path": "دفعة_01/1001280487.jpg",
+      "size_bytes": 169127,
+      "sha256": "b87603e4b446c755ad9b2e14f5fe27a8e9d46512efe09da3b15191a48aaaa6aa",
+      "source_record_ids": [
+        "p06"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p07",
+      "name": "IMG-20240606-WA0020.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240606-WA0020.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240606-WA0020.jpg",
+      "size_bytes": 63292,
+      "sha256": "e8ffc30e0122395628b7a8637165fd558074e747d127f90cfa4d589e6b83daeb",
+      "source_record_ids": [
+        "p07"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p08",
+      "name": "IMG-20240617-WA0080.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240617-WA0080.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240617-WA0080.jpg",
+      "size_bytes": 78357,
+      "sha256": "6a2d6b39b018c1121a5a6e0c1c06b16b5e2a1ed02698272883f5f73a12e41dc2",
+      "source_record_ids": [
+        "p08"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p09",
+      "name": "IMG-20240705-WA0062.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240705-WA0062.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240705-WA0062.jpg",
+      "size_bytes": 69229,
+      "sha256": "dfd6964eb29556b263a6bb9d18ed12b89733c1944ff15b512ec9bf25a7d28252",
+      "source_record_ids": [
+        "p09"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p10",
+      "name": "IMG-20240710-WA0209(1).jpg",
+      "path": "media/originals/دفعة_01/IMG-20240710-WA0209(1).jpg",
+      "source_archive_path": "دفعة_01/IMG-20240710-WA0209(1).jpg",
+      "size_bytes": 85515,
+      "sha256": "315850c00d39a8d32702989ae887ca34160634838f9eea0ce12e06adc0394f89",
+      "source_record_ids": [
+        "p10"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p11",
+      "name": "IMG-20240710-WA0211.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240710-WA0211.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240710-WA0211.jpg",
+      "size_bytes": 123817,
+      "sha256": "95f6da3f4a23267900909b9fd96d5e854e27f9f112400018aab08e76e89d3160",
+      "source_record_ids": [
+        "p11"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p12",
+      "name": "IMG-20240715-WA0102(1).jpg",
+      "path": "media/originals/دفعة_01/IMG-20240715-WA0102(1).jpg",
+      "source_archive_path": "دفعة_01/IMG-20240715-WA0102(1).jpg",
+      "size_bytes": 55286,
+      "sha256": "937d0561aa1664d43359a95e4acba88f47b829507d57c16b3fd86b9d8436e4e5",
+      "source_record_ids": [
+        "p12"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p13",
+      "name": "IMG-20240815-WA0136.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240815-WA0136.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240815-WA0136.jpg",
+      "size_bytes": 143818,
+      "sha256": "6ec122937c553a6f287557da23e38694edd471cdea3717ca199aeb72d29f959c",
+      "source_record_ids": [
+        "p13"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p14",
+      "name": "IMG-20240914-WA0000.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240914-WA0000.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240914-WA0000.jpg",
+      "size_bytes": 81130,
+      "sha256": "8820b0e992bc1bea80001f885f9788855af7ba3d7d42f6cd8ddc71730c0750a3",
+      "source_record_ids": [
+        "p14"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p15",
+      "name": "IMG-20240927-WA0044.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240927-WA0044.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240927-WA0044.jpg",
+      "size_bytes": 59444,
+      "sha256": "457d02b6aad6821b19a3d6f9057244eb2f7300f799e5f9d7937d9d4b01144060",
+      "source_record_ids": [
+        "p15"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p16",
+      "name": "IMG-20240927-WA0050.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240927-WA0050.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240927-WA0050.jpg",
+      "size_bytes": 75245,
+      "sha256": "17ac9cc5982325a3853fd09a5d06d3208f1ffc198397450857aabdb0032e1ff0",
+      "source_record_ids": [
+        "p16"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p17",
+      "name": "IMG-20240930-WA0009.jpg",
+      "path": "media/originals/دفعة_01/IMG-20240930-WA0009.jpg",
+      "source_archive_path": "دفعة_01/IMG-20240930-WA0009.jpg",
+      "size_bytes": 61143,
+      "sha256": "98c89228a57d956e366e196944ee073f32ea40aba49b3ff45ee6d130043cf0be",
+      "source_record_ids": [
+        "p17"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p18",
+      "name": "IMG-20241008-WA0040.jpg",
+      "path": "media/originals/دفعة_01/IMG-20241008-WA0040.jpg",
+      "source_archive_path": "دفعة_01/IMG-20241008-WA0040.jpg",
+      "size_bytes": 68059,
+      "sha256": "823f7f81a87a5b4e460ca4b131c6e6b86e326bd54343a5958e8137a98aa85488",
+      "source_record_ids": [
+        "p18"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p19",
+      "name": "IMG-20241008-WA0041.jpg",
+      "path": "media/originals/دفعة_01/IMG-20241008-WA0041.jpg",
+      "source_archive_path": "دفعة_01/IMG-20241008-WA0041.jpg",
+      "size_bytes": 46547,
+      "sha256": "3928a7ad69d0a1312b4d582a3d2b5f0047b891590120d24b62d284bf1cf630c0",
+      "source_record_ids": [
+        "p19"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p20",
+      "name": "IMG-20241124-WA0021(1).jpg",
+      "path": "media/originals/دفعة_02/IMG-20241124-WA0021(1).jpg",
+      "source_archive_path": "دفعة_02/IMG-20241124-WA0021(1).jpg",
+      "size_bytes": 258484,
+      "sha256": "2b4acab65c0b045e9e023e623ca0348258425107382733484bbe08ece6ce80f5",
+      "source_record_ids": [
+        "p20"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p21",
+      "name": "IMG-20241124-WA0023.jpg",
+      "path": "media/originals/دفعة_02/IMG-20241124-WA0023.jpg",
+      "source_archive_path": "دفعة_02/IMG-20241124-WA0023.jpg",
+      "size_bytes": 172548,
+      "sha256": "125d5c48d79c8305fdaf7ba12ff56cc7789b29f46dd23c38970d81b4d556bb79",
+      "source_record_ids": [
+        "p21"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p22",
+      "name": "IMG-20241124-WA0026(1).jpg",
+      "path": "media/originals/دفعة_02/IMG-20241124-WA0026(1).jpg",
+      "source_archive_path": "دفعة_02/IMG-20241124-WA0026(1).jpg",
+      "size_bytes": 244438,
+      "sha256": "5cb7f924b626edf3f5e1941dd093907e15d0a4adb8bfaec6cfb9f62024bcf649",
+      "source_record_ids": [
+        "p22"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p23",
+      "name": "IMG-20241124-WA0029.jpg",
+      "path": "media/originals/دفعة_02/IMG-20241124-WA0029.jpg",
+      "source_archive_path": "دفعة_02/IMG-20241124-WA0029.jpg",
+      "size_bytes": 178799,
+      "sha256": "87ee70d5c8c825c509b3226a8406b09e82588f56e06864e5f0f459637b0fb1db",
+      "source_record_ids": [
+        "p23"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p24",
+      "name": "IMG-20250301-WA0016(2).jpg",
+      "path": "media/originals/دفعة_02/IMG-20250301-WA0016(2).jpg",
+      "source_archive_path": "دفعة_02/IMG-20250301-WA0016(2).jpg",
+      "size_bytes": 146163,
+      "sha256": "02d60e0e195ceb172dd49ffb52760cdd1bc0a97900ebf1c602748fc1ce9de250",
+      "source_record_ids": [
+        "p24"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p25",
+      "name": "IMG-20250314-WA0035.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250314-WA0035.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250314-WA0035.jpg",
+      "size_bytes": 74092,
+      "sha256": "7e65d1dbb3776c3e575a75f1e0732cf33271e46f9e81347016d1ef63f3ddcd72",
+      "source_record_ids": [
+        "p25"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p26",
+      "name": "IMG-20250314-WA0036.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250314-WA0036.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250314-WA0036.jpg",
+      "size_bytes": 92840,
+      "sha256": "1c8ea80db4b98a5a4ab25b1ef77deab39fe33e61fe0406b2a526be7d21f49dc7",
+      "source_record_ids": [
+        "p26"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p27",
+      "name": "IMG-20250414-WA0075.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250414-WA0075.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250414-WA0075.jpg",
+      "size_bytes": 206394,
+      "sha256": "2be8cb3c2b774902541cc18401a27049d77171a73a3796dabbd1272fd14f3323",
+      "source_record_ids": [
+        "p27"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p28",
+      "name": "IMG-20250414-WA0077(1).jpg",
+      "path": "media/originals/دفعة_02/IMG-20250414-WA0077(1).jpg",
+      "source_archive_path": "دفعة_02/IMG-20250414-WA0077(1).jpg",
+      "size_bytes": 158046,
+      "sha256": "3d36151f0b4b0e150f5821d532e2284a598fccb4b93df4ee4b277c1af64aef44",
+      "source_record_ids": [
+        "p28"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p29",
+      "name": "IMG-20250414-WA0079(2).jpg",
+      "path": "media/originals/دفعة_02/IMG-20250414-WA0079(2).jpg",
+      "source_archive_path": "دفعة_02/IMG-20250414-WA0079(2).jpg",
+      "size_bytes": 188250,
+      "sha256": "e4a95e0f52417f1101ed081116b76221e49c69cefa5bfce531c9505e2984bfa4",
+      "source_record_ids": [
+        "p29"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p30",
+      "name": "IMG-20250414-WA0081.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250414-WA0081.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250414-WA0081.jpg",
+      "size_bytes": 177826,
+      "sha256": "e56c5dd53024d382c61932243ae98f2b150e516eec56c46566d9d86735d8870f",
+      "source_record_ids": [
+        "p30"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p31",
+      "name": "IMG-20250603-WA0093(1).jpg",
+      "path": "media/originals/دفعة_02/IMG-20250603-WA0093(1).jpg",
+      "source_archive_path": "دفعة_02/IMG-20250603-WA0093(1).jpg",
+      "size_bytes": 194402,
+      "sha256": "27e1c6bfb3f3ba1284d5cf7af19667d21a3fa13e5a8335d4707db95ac1d00979",
+      "source_record_ids": [
+        "p31"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p32",
+      "name": "IMG-20250603-WA0094(1).jpg",
+      "path": "media/originals/دفعة_02/IMG-20250603-WA0094(1).jpg",
+      "source_archive_path": "دفعة_02/IMG-20250603-WA0094(1).jpg",
+      "size_bytes": 210245,
+      "sha256": "e4f250aed226c254f596281bceeb62e19a0857fd2ab18e604e2a7c7a15fa9c13",
+      "source_record_ids": [
+        "p32"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p33",
+      "name": "IMG-20250603-WA0095.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250603-WA0095.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250603-WA0095.jpg",
+      "size_bytes": 164035,
+      "sha256": "10d636da67e4638eeb00c012598721ee4f0aac7958f95bb8adbb19dc0761eeaf",
+      "source_record_ids": [
+        "p33"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p34",
+      "name": "IMG-20250603-WA0097(1).jpg",
+      "path": "media/originals/دفعة_02/IMG-20250603-WA0097(1).jpg",
+      "source_archive_path": "دفعة_02/IMG-20250603-WA0097(1).jpg",
+      "size_bytes": 256345,
+      "sha256": "2f2445f283d148b612431867cc68ae0a64ca999eafac575de92abbc5d722810a",
+      "source_record_ids": [
+        "p34"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p35",
+      "name": "IMG-20250625-WA0050.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250625-WA0050.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250625-WA0050.jpg",
+      "size_bytes": 66350,
+      "sha256": "4bca34c8d601d70a1cca444c841b4cc73f7f3d2a640a76a1617dac28f736516b",
+      "source_record_ids": [
+        "p35"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p36",
+      "name": "IMG-20250713-WA0002.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250713-WA0002.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250713-WA0002.jpg",
+      "size_bytes": 196555,
+      "sha256": "ac50372afc5df1c989066dd0e59b169297a8a6ab53322b89d166e38ea9551b70",
+      "source_record_ids": [
+        "p36"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p37",
+      "name": "IMG-20250713-WA0003.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250713-WA0003.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250713-WA0003.jpg",
+      "size_bytes": 213374,
+      "sha256": "fba89f13faaa5aebf86d914c0b4f745124d69b05119fc9083b6c3ef9869adcd0",
+      "source_record_ids": [
+        "p37"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p38",
+      "name": "IMG-20250713-WA0004.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250713-WA0004.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250713-WA0004.jpg",
+      "size_bytes": 170768,
+      "sha256": "c2482c615ebf5850bf91839ea81e13780184b8600616f38206a7c8280d785be0",
+      "source_record_ids": [
+        "p38"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p39",
+      "name": "IMG-20250713-WA0005.jpg",
+      "path": "media/originals/دفعة_02/IMG-20250713-WA0005.jpg",
+      "source_archive_path": "دفعة_02/IMG-20250713-WA0005.jpg",
+      "size_bytes": 219360,
+      "sha256": "a5cc4bfe22dcf9acd7fd65bc8d195ebef7f3bf0fb6809fd55fe3bc61677359d3",
+      "source_record_ids": [
+        "p39"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p40",
+      "name": "IMG-20250713-WA0009.jpg",
+      "path": "media/originals/دفعة_03/IMG-20250713-WA0009.jpg",
+      "source_archive_path": "دفعة_03/IMG-20250713-WA0009.jpg",
+      "size_bytes": 184235,
+      "sha256": "ebd82aafe161dba69debfc94a24e0b531247b340067093681914db2c83a8a7b7",
+      "source_record_ids": [
+        "p40"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p41",
+      "name": "IMG-20250713-WA0012.jpg",
+      "path": "media/originals/دفعة_03/IMG-20250713-WA0012.jpg",
+      "source_archive_path": "دفعة_03/IMG-20250713-WA0012.jpg",
+      "size_bytes": 50091,
+      "sha256": "c05c3f7adb72ecf86287f81cb0f6c14ad9cf019361cf4d565356f92fdc322120",
+      "source_record_ids": [
+        "p41"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p42",
+      "name": "IMG-20250713-WA0020(1).jpg",
+      "path": "media/originals/دفعة_03/IMG-20250713-WA0020(1).jpg",
+      "source_archive_path": "دفعة_03/IMG-20250713-WA0020(1).jpg",
+      "size_bytes": 160946,
+      "sha256": "b261203f0ee7acaf5f2bc6afe2c4deba6ecab04ed001d79e3ff46015f6304067",
+      "source_record_ids": [
+        "p42"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p43",
+      "name": "IMG-20250713-WA0021(1).jpg",
+      "path": "media/originals/دفعة_03/IMG-20250713-WA0021(1).jpg",
+      "source_archive_path": "دفعة_03/IMG-20250713-WA0021(1).jpg",
+      "size_bytes": 145800,
+      "sha256": "f0fbd0473353b9f9d117c518c22cc2acedb7786f1737879a923b14fdda062411",
+      "source_record_ids": [
+        "p43"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p44",
+      "name": "IMG-20250713-WA0022.jpg",
+      "path": "media/originals/دفعة_03/IMG-20250713-WA0022.jpg",
+      "source_archive_path": "دفعة_03/IMG-20250713-WA0022.jpg",
+      "size_bytes": 154633,
+      "sha256": "642595332f504cf23469ba5d442203fd8e1b2d10f06d4660445922e4561fb45a",
+      "source_record_ids": [
+        "p44"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p45",
+      "name": "IMG-20250713-WA0026.jpg",
+      "path": "media/originals/دفعة_03/IMG-20250713-WA0026.jpg",
+      "source_archive_path": "دفعة_03/IMG-20250713-WA0026.jpg",
+      "size_bytes": 138081,
+      "sha256": "e74990610aac2087e3e8b0e0f88ed1e6d74a3b915dc195c9f5028ce0be4e68b5",
+      "source_record_ids": [
+        "p45"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p46",
+      "name": "IMG-20250713-WA0049.jpg",
+      "path": "media/originals/دفعة_03/IMG-20250713-WA0049.jpg",
+      "source_archive_path": "دفعة_03/IMG-20250713-WA0049.jpg",
+      "size_bytes": 180915,
+      "sha256": "91274d66c14f445e2ff180a73a596dd79fced80782dd5480f38c23e484504dd3",
+      "source_record_ids": [
+        "p46"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p47",
+      "name": "IMG-20260627-WA0011.jpg",
+      "path": "media/originals/دفعة_03/IMG-20260627-WA0011.jpg",
+      "source_archive_path": "دفعة_03/IMG-20260627-WA0011.jpg",
+      "size_bytes": 220425,
+      "sha256": "6d80bc4b7cadfa6274273e9d597f188b1d8ea9e07dac51be6a2eacaee1be43be",
+      "source_record_ids": [
+        "p47"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p48",
+      "name": "Screenshot_٢٠٢٦١٠٢٤_٠١٣٢١٧_WhatsApp.jpg",
+      "path": "media/originals/دفعة_03/Screenshot_٢٠٢٦١٠٢٤_٠١٣٢١٧_WhatsApp.jpg",
+      "source_archive_path": "دفعة_03/Screenshot_٢٠٢٦١٠٢٤_٠١٣٢١٧_WhatsApp.jpg",
+      "size_bytes": 204945,
+      "sha256": "21b066b98c9188f16097f398de26352e561b32d1fe5a158702f20fd114db23c4",
+      "source_record_ids": [
+        "p48"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p49",
+      "name": "Screenshot_٢٠٢٦١٠٢٤_٠١٣٢٣٥_WhatsApp.jpg",
+      "path": "media/originals/دفعة_03/Screenshot_٢٠٢٦١٠٢٤_٠١٣٢٣٥_WhatsApp.jpg",
+      "source_archive_path": "دفعة_03/Screenshot_٢٠٢٦١٠٢٤_٠١٣٢٣٥_WhatsApp.jpg",
+      "size_bytes": 218155,
+      "sha256": "ef887a151a899c9f5c2d04a3ebc43d5cdbe038b727f7dd28aae4c6ca5224cfd3",
+      "source_record_ids": [
+        "p49"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p50",
+      "name": "٢٠١٩٠٣٢٢_١١١٧٠٦.jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٣٢٢_١١١٧٠٦.jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٣٢٢_١١١٧٠٦.jpg",
+      "size_bytes": 1419243,
+      "sha256": "4fb0516bb905d964f3355c072e5b4f4fd2c5cf437d36dad3c9ede70eadb832a0",
+      "source_record_ids": [
+        "p50"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p51",
+      "name": "٢٠١٩٠٣٢٩_١٨٠١١٨ (1).jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٣٢٩_١٨٠١١٨ (1).jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٣٢٩_١٨٠١١٨ (1).jpg",
+      "size_bytes": 1432664,
+      "sha256": "9357dfb81218c1d17e407e6d1583794e830bfbaece2b534bd8e25a10367500c1",
+      "source_record_ids": [
+        "p51"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p52",
+      "name": "٢٠١٩٠٤٠٥_١٠٢٤٤٧ (2).jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٤٠٥_١٠٢٤٤٧ (2).jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٤٠٥_١٠٢٤٤٧ (2).jpg",
+      "size_bytes": 1627759,
+      "sha256": "af924bc1a967335600c070af412bbace2b1010163f6febf4bf0c3e5cacee8074",
+      "source_record_ids": [
+        "p52"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p53",
+      "name": "٢٠١٩٠٤٠٥_١٠٢٤٥٥ (1).jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٤٠٥_١٠٢٤٥٥ (1).jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٤٠٥_١٠٢٤٥٥ (1).jpg",
+      "size_bytes": 1316028,
+      "sha256": "5a6dca49b2945f3d48e475fdd8ffe0ba8c219f39660296f67d63a97275bd46d2",
+      "source_record_ids": [
+        "p53"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p54",
+      "name": "٢٠١٩٠٤٠٥_١٠٣٠١٨.jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٤٠٥_١٠٣٠١٨.jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٤٠٥_١٠٣٠١٨.jpg",
+      "size_bytes": 1367433,
+      "sha256": "983fcdd8b9b95a9200a721535bdbe8cb72fe09d9e570102c291d3efca8c0a5db",
+      "source_record_ids": [
+        "p54"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p55",
+      "name": "٢٠١٩٠٤٠٨_١٧٣٣٤٩.jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٤٠٨_١٧٣٣٤٩.jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٤٠٨_١٧٣٣٤٩.jpg",
+      "size_bytes": 1052070,
+      "sha256": "d7dd1211a7dc3a03bf4d52ae804029954f253ac5a4603504848f9265f8a33c9b",
+      "source_record_ids": [
+        "p55"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p56",
+      "name": "٢٠١٩٠٤٠٨_١٧٣٣٥٤ (1).jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٤٠٨_١٧٣٣٥٤ (1).jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٤٠٨_١٧٣٣٥٤ (1).jpg",
+      "size_bytes": 1220953,
+      "sha256": "0f5b675c1d5ff15f7e6f751abc77235629eec92c90c7fd57f208a22bd5251ac4",
+      "source_record_ids": [
+        "p56"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p57",
+      "name": "٢٠١٩٠٤١٢_١٠٠٨٢٥ (1).jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٤١٢_١٠٠٨٢٥ (1).jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٤١٢_١٠٠٨٢٥ (1).jpg",
+      "size_bytes": 1272999,
+      "sha256": "147944853f3971870e8812afc3e57adb709e4af73bf6ad3f7223875b0fba4315",
+      "source_record_ids": [
+        "p57"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p58",
+      "name": "٢٠١٩٠٤٢٦_١٣٥١٤١.jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٤٢٦_١٣٥١٤١.jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٤٢٦_١٣٥١٤١.jpg",
+      "size_bytes": 595419,
+      "sha256": "e62cf421b4a1c955a83db17789f00d8a76df659bb34e15d60e4bf867f898f55b",
+      "source_record_ids": [
+        "p58"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p59",
+      "name": "٢٠١٩٠٥١١_١٨٥٥١٩.jpg",
+      "path": "media/originals/دفعة_03/٢٠١٩٠٥١١_١٨٥٥١٩.jpg",
+      "source_archive_path": "دفعة_03/٢٠١٩٠٥١١_١٨٥٥١٩.jpg",
+      "size_bytes": 835583,
+      "sha256": "4f41a187185b5e116c27b4a157293d9bfa3c21a23054f2c6c52d309185010435",
+      "source_record_ids": [
+        "p59"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p60",
+      "name": "٢٠١٩٠٩٢٧_١٢٥٠٠٥(1).jpg",
+      "path": "media/originals/دفعة_04/٢٠١٩٠٩٢٧_١٢٥٠٠٥(1).jpg",
+      "source_archive_path": "دفعة_04/٢٠١٩٠٩٢٧_١٢٥٠٠٥(1).jpg",
+      "size_bytes": 704651,
+      "sha256": "d23b6a0c2828efb584fe8991f0a280fadc3ba20ea6c8346ee46d8d4494bece6e",
+      "source_record_ids": [
+        "p60"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p61",
+      "name": "٢٠١٩١٠١٤_٠٧٤٤٢٨.jpg",
+      "path": "media/originals/دفعة_04/٢٠١٩١٠١٤_٠٧٤٤٢٨.jpg",
+      "source_archive_path": "دفعة_04/٢٠١٩١٠١٤_٠٧٤٤٢٨.jpg",
+      "size_bytes": 984077,
+      "sha256": "39fa7bb7a8c5d69ec4dde502b6fc9f0490f32ca484a615c8991a59a51d93fca3",
+      "source_record_ids": [
+        "p61"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    },
+    {
+      "id": "p62",
+      "name": "٢٠١٩١٢١٥_١٢٥٩٤٤ (1).jpg",
+      "path": "media/originals/دفعة_04/٢٠١٩١٢١٥_١٢٥٩٤٤ (1).jpg",
+      "source_archive_path": "دفعة_04/٢٠١٩١٢١٥_١٢٥٩٤٤ (1).jpg",
+      "size_bytes": 840924,
+      "sha256": "c8db6da4017317bfba87f55e5c9f082c70429b02edc3b87228ebf5c9a96379e5",
+      "source_record_ids": [
+        "p62"
+      ],
+      "index_hash_matches": true,
+      "source_record_hash_matches": true,
+      "copied_hash_matches": true
+    }
+  ]
+}
