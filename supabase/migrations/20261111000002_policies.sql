@@ -93,7 +93,7 @@ begin
     where id = 'published' returning version into pv;
   insert into public.public_content(id, doc, version, published_at) values ('site', p_public, pv, now())
     on conflict (id) do update set doc = excluded.doc, version = excluded.version, published_at = now();
-  delete from public.page_meta;
+  delete from public.page_meta where true;
   for m in select * from jsonb_array_elements(p_meta) loop
     insert into public.page_meta(path, lang, title, description, image, image_width, image_height, kind)
     values (m->>'path', m->>'lang', left(m->>'title', 200), left(coalesce(m->>'description',''), 400),

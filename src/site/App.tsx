@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { PublicDoc, SiteDoc } from '../lib/types.ts';
-import { configured, hasSession, loadSupabase } from '../lib/env.ts';
+import { configured, hasSession, loadSupabase, trackView } from '../lib/env.ts';
 import { useLocation } from '../lib/router.ts';
 import { stripLocale, toPublic, tr, normalize, periodPath, storyPath } from '../lib/content.ts';
 import { themeCss } from '../lib/defaults.ts';
@@ -144,6 +144,7 @@ function Title({ doc, path, lang }: { doc: PublicDoc; path: string; lang: 'ar' |
     if (path === '/account') title = tr(doc.ui.account, lang);
     document.title = title ? `${title} — ${site}` : site;
   }, [doc, path, lang]);
+  useEffect(() => { if (!location.pathname.startsWith('/preview')) trackView(path, lang); }, [path, lang]);
   return null;
 }
 

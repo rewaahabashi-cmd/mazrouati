@@ -115,6 +115,8 @@ function Dashboard({ email }: { email: string }) {
   const store = useDraftStore(toast);
   const [section, setSection] = useState<SectionId>(() => (location.hash.slice(1) as SectionId) || 'overview');
   const [counts, setCounts] = useState({ inbox: 0 });
+  // جهاز المديرة لا يُحسب في عدّاد الزيارات
+  useEffect(() => { try { localStorage.setItem('mazrouati-no-count', '1'); } catch { /* */ } }, []);
   useEffect(() => { history.replaceState(null, '', '/admin#' + section); window.scrollTo({ top: 0 }); }, [section]);
   const loadCounts = useCallback(async () => {
     const [a, b, c] = await Promise.all([

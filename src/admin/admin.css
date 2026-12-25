@@ -129,3 +129,12 @@
 .tbl th, .tbl td { text-align: start; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .tbl th { font-weight: 600; color: var(--text-soft); font-size: .8rem; }
 @media (max-width: 640px) { .tbl thead { display: none; } .tbl tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); } .tbl td { display: block; border: 0; padding: 2px 0; } }
+
+/* عدّاد الزيارات */
+.visits-bars { display: flex; align-items: flex-end; gap: 3px; height: 90px; margin: 14px 0 4px; direction: ltr; }
+.visits-bars .vb { flex: 1; height: 100%; display: flex; align-items: flex-end; }
+.visits-bars .vb i { display: block; width: 100%; background: var(--accent); border-radius: 3px 3px 0 0; opacity: .85; }
+.visits-top { padding: 0; margin: 6px 0 10px; list-style: none; counter-reset: v; }
+.visits-top li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid rgba(70,53,43,.1); }
+.visits-top li b { font-variant-numeric: tabular-nums; }
+.hint { font-size: .85em; opacity: .75; margin: 4px 0; }

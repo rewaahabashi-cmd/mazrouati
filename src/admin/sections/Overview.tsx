@@ -1,5 +1,6 @@
 import { useStore } from '../store.tsx';
 import { useMediaFacts } from '../kit.tsx';
+import { Visits } from './Visits.tsx';
 
 export function Overview({ go, counts }: { go: (s: any) => void; counts: { inbox: number } }) {
   const { doc, dirty } = useStore();
@@ -21,6 +22,7 @@ export function Overview({ go, counts }: { go: (s: any) => void; counts: { inbox
         <div className="stat"><b>{review}</b><span>صورة هويتها غير مؤكدة</span></div>
         <div className={'stat' + (missing ? ' warn' : '')}><b>{missing}</b><span>صورة أصلية بانتظار الرفع</span></div>
       </div>
+      <Visits />
       <div className="card">
         <h2>اختصارات</h2>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>

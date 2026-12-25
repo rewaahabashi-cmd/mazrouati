@@ -18,3 +18,21 @@ export async function rest<T>(path: string): Promise<T> {
 
 export const hasSession = () => { try { return !!localStorage.getItem('mazrouati-auth'); } catch { return false; } };
 export const loadSupabase = () => import('./supabase.ts').then((m) => m.supabase);
+
+/** عدّاد الزيارات: مرة لكل صفحة في الجلسة، دون أي بيانات شخصية. لا يُحسب جهاز المديرة. */
+export function trackView(path: string, lang: string) {
+  try {
+    if (!configured || localStorage.getItem('mazrouati-no-count') === '1') return;
+    if (/bot|crawl|spider|preview|facebookexternalhit|linkedinbot|slurp/i.test(navigator.userAgent)) return;
+    const key = 'mz-seen:' + lang + path;
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, '1');
+    const isNew = !sessionStorage.getItem('mz-visit');
+    if (isNew) sessionStorage.setItem('mz-visit', '1');
+    fetch(`${SB_URL}/rest/v1/rpc/track_view`, {
+      method: 'POST', keepalive: true,
+      headers: { 'content-type': 'application/json', apikey: SB_ANON, ...(SB_ANON.startsWith('eyJ') ? { authorization: `Bearer ${SB_ANON}` } : {}) },
+      body: JSON.stringify({ p_path: path, p_lang: lang, p_new_visit: isNew }),
+    }).catch(() => {});
+  } catch { /* العدّاد اختياري ولا يعطّل الموقع */ }
+}
