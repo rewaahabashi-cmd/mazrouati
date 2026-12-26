@@ -5,6 +5,7 @@ import '@fontsource/amiri/700.css';
 import '@fontsource/noto-sans-arabic/400.css';
 import '@fontsource/noto-sans-arabic/500.css';
 import '@fontsource/noto-sans-arabic/600.css';
+import '@fontsource/aref-ruqaa/400.css';
 import '@fontsource-variable/newsreader/index.css';
 import './styles/site.css';
 import { SiteApp } from './site/App.tsx';

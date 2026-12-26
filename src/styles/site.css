@@ -124,6 +124,28 @@ html[lang='en'] .wordmark .en { font-family: system-ui, sans-serif; }
 .plate figcaption .no { font-family: var(--f-display); color: var(--earth); }
 .plate button.zoom { all: unset; cursor: zoom-in; display: block; border-radius: var(--radius-photo); }
 .plate button.zoom:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+/* ── الصور المطبوعة: إطار عاجي، ميل خفيف، دبوس أو شريط ───── */
+.plate.print { --print-pad: clamp(9px, 1.1vw, 14px); background: #fcfaf6; padding: var(--print-pad) var(--print-pad) 0; border-radius: 2px; transform: rotate(var(--tilt, 0deg)); transition: transform 420ms var(--ease), box-shadow 420ms var(--ease); box-shadow: 0 1px 2px color-mix(in srgb, var(--dark) 14%, transparent), 0 26px 40px -24px color-mix(in srgb, var(--dark) 48%, transparent); width: min(100%, calc(var(--maxh, 9999px) * var(--ar, 1) + var(--print-pad) * 2)); }
+.plate.print .frame { border-radius: 0; box-shadow: none; background: var(--mat); }
+.plate.print button.zoom { border-radius: 0; }
+.plate.print:hover, .plate.print:focus-within { transform: rotate(0deg) translateY(-6px); box-shadow: 0 2px 4px color-mix(in srgb, var(--dark) 12%, transparent), 0 36px 50px -26px color-mix(in srgb, var(--dark) 52%, transparent); z-index: 3; }
+.plate.print figcaption { margin: 0; padding: 10px 2px 14px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+.plate.print figcaption .hand { font: 400 clamp(1.05rem, 1.6vw, 1.3rem)/1.35 'Aref Ruqaa', var(--f-display); color: #5a463a; }
+[dir='ltr'] .plate.print figcaption .hand { font: italic 400 clamp(1rem, 1.5vw, 1.2rem)/1.35 var(--f-display); }
+.plate.print figcaption .hand .no { font-family: var(--f-display); color: var(--earth); margin-inline-end: 8px; }
+.plate.print figcaption .meta { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; justify-content: center; }
+.plate.print .print-foot { display: block; height: clamp(26px, 3.4vw, 44px); }
+.plate.print .tape { width: clamp(72px, 9vw, 110px); height: clamp(20px, 2.4vw, 28px); top: -12px; inset-inline-start: 50%; translate: 50% 0; background: color-mix(in srgb, var(--accent, #be8062) 40%, transparent); }
+[dir='ltr'] .plate.print .tape { translate: -50% 0; }
+.plate.print .pin { position: absolute; z-index: 2; top: -16px; inset-inline-start: 50%; translate: 50% 0; width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #f2c2a6 0 14%, #c27a58 34%, #8a4e35 78%); box-shadow: 3px 7px 6px -3px color-mix(in srgb, var(--dark) 45%, transparent); }
+[dir='ltr'] .plate.print .pin { translate: -50% 0; }
+.spread { padding-top: 26px; padding-bottom: 36px; }
+.story-row .pics .frame { background: #fcfaf6; padding: 8px 8px 26px; border-radius: 2px; box-shadow: 0 1px 2px color-mix(in srgb, var(--dark) 14%, transparent), 0 22px 34px -22px color-mix(in srgb, var(--dark) 45%, transparent); transform: rotate(-1.8deg); transition: transform 420ms var(--ease); }
+.story-row .pics .frame + .frame { transform: rotate(2.4deg); margin-top: 22px; }
+.story-row:hover .pics .frame { transform: rotate(0deg) translateY(-4px); }
+@media (prefers-reduced-motion: reduce) { .plate.print, .story-row .pics .frame { transition: none; } .plate.print:hover, .plate.print:focus-within { transform: rotate(var(--tilt, 0deg)); } }
+
 .pending-tag { font: 500 .74rem/1.4 var(--f-ui); color: var(--earth); background: var(--paper-deep); padding: 2px 8px; border-radius: 99px; }
 .date-tag { font: 400 .78rem/1.4 var(--f-ui); color: var(--muted); }
 .date-tag abbr { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor: help; }

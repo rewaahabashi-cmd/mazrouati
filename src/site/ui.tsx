@@ -46,28 +46,42 @@ export function DateTag({ photo }: { photo: PublicPhoto }) {
   return <span className="date-tag"><abbr title={t('approxHelp')}>{lang === 'ar' ? `نحو ${d}` : `c. ${d}`}</abbr></span>;
 }
 
+/** شكل ثابت لكل صورة (ميل ودبوس أو شريط) يُشتق من معرّفها، فلا يتغيّر بين الزيارات. */
+function printLook(id: string) {
+  let h = 0;
+  for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
+  const tilts = [-2.2, 1.6, -1.1, 2.4, -1.8, 0.9, 1.3, -2.6];
+  return { tilt: tilts[h % tilts.length], pin: (h >> 3) % 2 === 0 };
+}
+
 export function Plate({ photo, sizes, onOpen, caption, eager, tape, index, className }: {
   photo: PublicPhoto; sizes: string; onOpen?: () => void; caption?: boolean; eager?: boolean; tape?: boolean; index?: number; className?: string;
 }) {
   const { t, tr } = useT();
   const landscape = photo.width > photo.height * 1.15;
+  const look = printLook(photo.id);
+  const pin = tape ? false : look.pin;
   const frame = (
     <div className="frame" style={{ aspectRatio: `${photo.width} / ${photo.height}` }}>
       <Img photo={photo} sizes={sizes} eager={eager} />
     </div>
   );
   return (
-    <figure className={['plate', landscape ? 'landscape' : 'portrait', className].filter(Boolean).join(' ')} style={{ '--ar': photo.width / photo.height } as React.CSSProperties}>
-      {tape && <span className="tape" aria-hidden="true" />}
+    <figure
+      className={['plate', 'print', landscape ? 'landscape' : 'portrait', className].filter(Boolean).join(' ')}
+      style={{ '--ar': photo.width / photo.height, '--tilt': `${look.tilt}deg` } as React.CSSProperties}
+    >
+      {pin ? <span className="pin" aria-hidden="true" /> : <span className="tape" aria-hidden="true" />}
       {onOpen ? <button className="zoom" onClick={onOpen} aria-label={`${t('zoom')}: ${tr(photo.title)}`}>{frame}</button> : frame}
-      {caption !== false && (
+      {caption !== false ? (
         <figcaption>
-          {index != null && <span className="no">{index}</span>}
-          <span>{tr(photo.title)}</span>
-          <DateTag photo={photo} />
-          {photo.pending && <span className="pending-tag">{t('undetermined')}</span>}
+          <span className="hand">{index != null && <span className="no">{index}</span>}{tr(photo.title)}</span>
+          <span className="meta">
+            <DateTag photo={photo} />
+            {photo.pending && <span className="pending-tag">{t('undetermined')}</span>}
+          </span>
         </figcaption>
-      )}
+      ) : <span className="print-foot" aria-hidden="true" />}
     </figure>
   );
 }
